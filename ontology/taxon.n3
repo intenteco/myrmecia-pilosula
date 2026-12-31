@@ -1,8 +1,8 @@
-@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix ecopunk: <https://ns.civics.au/ecopunk/ontology/biosphere#> .
 @prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://ecopunk.org/entity/taxa/myrmecia-pilosula> a ecopunk:TaxonEmbodiment , dwc:Taxon ;
+<https://ns.civics.au/ecopunk/entity/taxa/myrmecia-pilosula> a ecopunk:TaxonEmbodiment , dwc:Taxon ;
     dwc:scientificName "Myrmecia pilosula" ;
     dwc:vernacularName "Jack jumper ant" ;
     dwc:family "Formicidae" ;
@@ -12,10 +12,10 @@
     ecopunk:bodyPlan "hexapod" ;
     ecopunk:note "black body, orange legs and mandibles, raised forelegs. Dimensions are published handbook midpoints for rigging, not a survey of a private site. Observation is non-violent." .
 
-<https://ecopunk.org/entity/taxa/myrmecia-pilosula> ecopunk:hasAffordance <https://ecopunk.org/entity/taxa/myrmecia-pilosula#trigger_buzz_pollination> ,
-    <https://ecopunk.org/entity/taxa/myrmecia-pilosula#trigger_myrmecochory_seed_carry> ,
-    <https://ecopunk.org/entity/taxa/myrmecia-pilosula#trigger_eucalypt_canopy_alighting> ,
-    <https://ecopunk.org/entity/taxa/myrmecia-pilosula#trigger_nonviolent_alert_retreat> .
-<https://ecopunk.org/entity/taxa/myrmecia-pilosula> ecopunk:hasSocket <https://ecopunk.org/entity/taxa/myrmecia-pilosula#socket_tarsus_ground> ,
-    <https://ecopunk.org/entity/taxa/myrmecia-pilosula#socket_mandible_carry> ,
-    <https://ecopunk.org/entity/taxa/myrmecia-pilosula#socket_perch> .
+<https://ns.civics.au/ecopunk/entity/taxa/myrmecia-pilosula> ecopunk:hasAffordance <https://ns.civics.au/ecopunk/entity/taxa/myrmecia-pilosula#trigger_buzz_pollination> ,
+    <https://ns.civics.au/ecopunk/entity/taxa/myrmecia-pilosula#trigger_myrmecochory_seed_carry> ,
+    <https://ns.civics.au/ecopunk/entity/taxa/myrmecia-pilosula#trigger_eucalypt_canopy_alighting> ,
+    <https://ns.civics.au/ecopunk/entity/taxa/myrmecia-pilosula#trigger_nonviolent_alert_retreat> .
+<https://ns.civics.au/ecopunk/entity/taxa/myrmecia-pilosula> ecopunk:hasSocket <https://ns.civics.au/ecopunk/entity/taxa/myrmecia-pilosula#socket_tarsus_ground> ,
+    <https://ns.civics.au/ecopunk/entity/taxa/myrmecia-pilosula#socket_mandible_carry> ,
+    <https://ns.civics.au/ecopunk/entity/taxa/myrmecia-pilosula#socket_perch> .

@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 108288,
-    "path": "\\\\?\\C:\\github\\eco-intent\\myrmecia-pilosula\\dist\\myrmecia-pilosula.10d",
+    "path": "\\/?/<workspace>/eco-intent/myrmecia-pilosula/dist/myrmecia-pilosula.10d",
     "sha256": "843df134da1960cb8b2050c5ff6418dcf3b278d6fb5c4c0d61d910ed49d65371"
   },
   "textures": {
