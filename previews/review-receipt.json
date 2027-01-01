@@ -19,7 +19,7 @@
       0.007069999817758799,
       0.0004100000951439142
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 1,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 6240,
     "vertex_count": 3198,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 108288,
-    "path": "\\/?/<workspace>/eco-intent/myrmecia-pilosula/dist/myrmecia-pilosula.10d",
-    "sha256": "843df134da1960cb8b2050c5ff6418dcf3b278d6fb5c4c0d61d910ed49d65371"
+    "bytes": 956416,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\myrmecia-pilosula\\subd\\export\\myrmecia-pilosula-pbr.10d",
+    "sha256": "48d730df71d461bd1cacd334f18827ed4132225cea3b7c53611833bfc9264053"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 108712,
+      "bytes": 4710214,
       "camera_distance_applied": 0.05000000074505806,
       "camera_distance_requested": 0.03337967395782471,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "ef964254dc0abc099e2ca7d4796ba7fa3123392f999e9d572c5749ae1ab27abf",
+      "sha256": "9ed776506fdc34f84fcb5004baed14d66fdddedf3b77191487bba8ba71d94644",
       "width": 2048
     },
     {
-      "bytes": 127662,
+      "bytes": 4727742,
       "camera_distance_applied": 0.05000000074505806,
       "camera_distance_requested": 0.03337967395782471,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "6b15dded2bd166520982fc44bbd7b1ca5aa113dabdbc1d12734c545be7d16fc1",
+      "sha256": "02406f160796ebe2e47a633d66766817ba5317181a39518956389aefdc7cd59c",
       "width": 2048
     },
     {
-      "bytes": 120377,
+      "bytes": 4709130,
       "camera_distance_applied": 0.05000000074505806,
       "camera_distance_requested": 0.03337967395782471,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "a85fd8b794fd2dcb83b61d76b0ac09f63b35a82bb7d47d34964f42cc4bc31b34",
+      "sha256": "497bdba68a17a092ec952226644c3004092f1a7942f3618df8abf52f30715213",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-17",
-  "slug": "myrmecia-pilosula",
-  "inspected_by_generator": false
+  ]
 }
