@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 960768,
-    "path": "\\\\?\\C:\\github\\eco-intent\\myrmecia-pilosula\\dist\\myrmecia-pilosula-pbr.10d",
+    "path": "myrmecia-pilosula/dist/myrmecia-pilosula-pbr.10d",
     "sha256": "1341bfe5b59c131489344031da15016d1345f4fa36b2f73560d9f79aff6cac7a"
   },
   "textures": {
     "asset_key": "outputs/myrmecia-pilosula-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\myrmecia-pilosula\\dist\\myrmecia-pilosula.hmc",
+    "hmc_path": "myrmecia-pilosula/dist/myrmecia-pilosula.hmc",
     "hmc_sha256": "ef1872d1ea085d13f8aa9c218baaf817afb0b5f823911586c863aca88f2f8fea",
     "requested": 0,
     "resident": 0
